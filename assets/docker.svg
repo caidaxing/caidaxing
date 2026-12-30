@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="110" height="38" viewBox="0 0 110 38" fill="none">
+<style>
+text{font-family:Inter,Arial,"PingFang SC","Microsoft YaHei",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="110" height="38" rx="10" fill="#101c30"/><path d="M20.5 5A2.5 2.5 0 0 0 18 7.5 2.5 2.5 0 0 0 15.5 5H12v2a3 3 0 0 0 3 3h1.5v1.5H15A4.5 4.5 0 0 1 10.5 7V5H4a4 4 0 0 0-4 4v6a4 4 0 0 0 4 4h11a4 4 0 0 0 4-4v-5h2a3 3 0 0 0 3-3V5Z" transform="translate(12 9) scale(.8333)" fill="#63cfff"/><text x="42" y="24.7" font-size="15.2" fill="#edf6ff" font-weight="600">Docker</text></svg>

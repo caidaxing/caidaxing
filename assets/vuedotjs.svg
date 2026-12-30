@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="38" viewBox="0 0 104 38" fill="none">
+<style>
+text{font-family:Inter,Arial,"PingFang SC","Microsoft YaHei",sans-serif}.mono{font-family:"SFMono-Regular",Consolas,"Liberation Mono",monospace}
+
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="104" height="38" rx="10" fill="#101c30"/><path d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z" transform="translate(12 9) scale(.8333)" fill="#5ce3b2"/><text x="42" y="24.7" font-size="15.2" fill="#edf6ff" font-weight="600">Vue.js</text></svg>

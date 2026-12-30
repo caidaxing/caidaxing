@@ -1,0 +1,1 @@
+The six technology marks in the README are sourced from [Simple Icons](https://github.com/simple-icons/simple-icons) and belong to their respective owners. The illustrations and calendar are local SVGs. The GitHub workflow updates only the contribution and language charts.
