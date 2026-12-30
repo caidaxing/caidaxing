@@ -2,17 +2,6 @@
 
 <p align="center">用代码复盘 A 股，用 AI 拍短片。</p>
 
-### Selected projects  /  我的项目
-
-<p align="center">
-  <a href="https://github.com/caidaxing/meirifupan"><img width="390" src="./assets/market.svg" alt="每日复盘 · 从涨停梯队看板块轮动"></a>
-  <a href="https://github.com/caidaxing/daoyan-video-director"><img width="390" src="./assets/director.svg" alt="Video Director · 把金融研报做成短视频"></a>
-</p>
-<p align="center">
-  <a href="https://github.com/caidaxing/dramaflow"><img width="390" src="./assets/drama.svg" alt="DramaFlow · 把小说拆成分镜，再做成短剧"></a>
-  <a href="https://github.com/caidaxing/iprompt-2.0"><img width="390" src="./assets/prompt.svg" alt="iPrompt Studio · 看出图案例，试不同模型"></a>
-</p>
-
 ### Tech stack  /  常用工具
 
 <p align="center">
@@ -31,6 +20,6 @@
   <img width="100%" src="./assets/pulse.svg" alt="近一年贡献次数、活跃天数、最长连续贡献天数和四个公开项目的语言占比">
 </picture>
 
-<sub>近一年 GitHub 贡献记录 · 语言占比按上方四个项目的代码字节统计</sub>
+<sub>近一年 GitHub 贡献记录 · 语言占比按四个公开项目的代码字节统计</sub>
 
 <!-- Technology logos via Simple Icons, see CREDITS.md. -->
